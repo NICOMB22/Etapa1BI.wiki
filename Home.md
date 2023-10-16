@@ -2,6 +2,7 @@
 
 Código de la solución creada: El notebook ejecutado se encuentra en el repositorio del equipo bajo el nombre de "proyecto_etapa1.ipynb"
 https://github.com/NICOMB22/Etapa1BI
+
 Archivos utilizados:https://github.com/NICOMB22/Etapa1BI/tree/main/datos
 
 Documento: [Entrega 1 Proyecto BI.pdf](https://github.com/NICOMB22/Etapa1BI/files/12911326/Entrega.1.Proyecto.BI.pdf)

@@ -12,3 +12,9 @@ Video:
 
 https://github.com/NICOMB22/Etapa1BI/assets/78225654/0bbbf784-d78f-4cfd-bb7a-f8bcf09727ce
 
+Integrantes del equipo:
+
+- Sebastian Ibañez
+- Nicolás Maldonado
+- David Rincón
+
